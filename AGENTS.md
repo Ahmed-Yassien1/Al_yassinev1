@@ -1,0 +1,2 @@
+- Serve public, read-only third-party catalogs through validated TanStack `/api/public` routes so providers can be cached and failures stay isolated from the UI.
+- Keep supported reciter IDs, names, and slugs in one shared catalog used by audio APIs and indexable pages so playback and search listings cannot drift.
