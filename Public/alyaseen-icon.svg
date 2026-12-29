@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="شعار آل ياسين">
+  <defs>
+    <linearGradient id="g" x1="96" x2="416" y1="64" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d6b3d"/>
+      <stop offset="1" stop-color="#064524"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="170" x2="342" y1="150" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4d675"/>
+      <stop offset="1" stop-color="#c9a84c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <path fill="url(#gold)" d="M256 90c54 38 82 86 82 143v112h42v52H132v-52h42V233c0-57 28-105 82-143Zm0 66c-24 25-36 52-36 82v107h72V238c0-30-12-57-36-82Z"/>
+  <path fill="#fff7d6" d="M256 54c8 31 28 52 59 60-31 8-51 29-59 60-8-31-28-52-59-60 31-8 51-29 59-60Z" opacity=".95"/>
+  <text x="256" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="78" font-weight="800" fill="#fff7d6">ي</text>
+</svg>
